@@ -1,0 +1,17 @@
+name: Thực Hiện Đọc file README
+
+on:
+  push:
+   branches: ["main"]
+jobs:
+ thuc_hanh_doc_file:
+   runs-on: ubuntu-latest
+
+   steps:
+     - name: Bước 1 - Xin chào 
+       run: echo "Hello Word"
+     - name: Bước 2 - Tái code 
+       uses: actions/checkout@v6.0.2
+     - name: bước 3 - đọc file 
+       run: cat README.md
+    
